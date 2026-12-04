@@ -1,0 +1,183 @@
+{
+  "landmarks": {
+    "scene_anchors": [
+      0
+    ],
+    "min_map_anchors": 2,
+    "min_map_span_px": 155,
+    "search_radius_px": 8,
+    "agreement_px": 2
+  },
+  "visibility": {
+    "section_length_px": 76,
+    "max_changed_fraction": 0.43
+  },
+  "corridor_radius_px": 23,
+  "warn_eta_s": 1.6,
+  "urgent_eta_s": 0.8,
+  "urgent_distance_px": 165,
+  "near_exit": {
+    "hold_s": 0.45,
+    "centerline_px": 13,
+    "min_advance_px": 2.5,
+    "hue_ranges": {
+      "red": [
+        [
+          0,
+          5
+        ],
+        [
+          170,
+          179
+        ]
+      ],
+      "blue": [
+        [
+          88,
+          127
+        ]
+      ]
+    }
+  },
+  "reference_size": [
+    960,
+    600
+  ],
+  "path": [
+    [
+      405,
+      90
+    ],
+    [
+      427,
+      91
+    ],
+    [
+      452,
+      97
+    ],
+    [
+      475,
+      103
+    ],
+    [
+      498,
+      112
+    ],
+    [
+      522,
+      126
+    ],
+    [
+      542,
+      143
+    ],
+    [
+      563,
+      162
+    ],
+    [
+      574,
+      178
+    ],
+    [
+      585,
+      198
+    ],
+    [
+      598,
+      222
+    ],
+    [
+      619,
+      250
+    ],
+    [
+      641,
+      270
+    ],
+    [
+      659,
+      282
+    ],
+    [
+      683,
+      293
+    ],
+    [
+      704,
+      301
+    ],
+    [
+      733,
+      307
+    ],
+    [
+      770,
+      310
+    ],
+    [
+      813,
+      311
+    ]
+  ],
+  "guide_arrows": [
+    {
+      "patch": [
+        243,
+        57,
+        35,
+        29
+      ],
+      "search": [
+        243,
+        57,
+        35,
+        29
+      ]
+    },
+    {
+      "patch": [
+        234,
+        29,
+        31,
+        28
+      ],
+      "search": [
+        226,
+        20,
+        91,
+        239
+      ]
+    }
+  ],
+  "settings_anchor": 0,
+  "anchors": [
+    [
+      777,
+      28,
+      34,
+      32
+    ],
+    [
+      97,
+      64,
+      22,
+      42
+    ],
+    [
+      215,
+      563,
+      36,
+      16
+    ],
+    [
+      625,
+      64,
+      46,
+      26
+    ]
+  ],
+  "reference": "tree_stump_16x10_clean.png",
+  "guide_reference": "tree_stump_16x10_guide.png"
+}

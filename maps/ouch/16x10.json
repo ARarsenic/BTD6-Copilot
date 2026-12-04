@@ -1,0 +1,247 @@
+{
+  "landmarks": {
+    "scene_anchors": [
+      0
+    ],
+    "min_map_anchors": 2,
+    "min_map_span_px": 155,
+    "search_radius_px": 8,
+    "agreement_px": 2
+  },
+  "visibility": {
+    "section_length_px": 76,
+    "max_changed_fraction": 0.43
+  },
+  "warn_eta_s": 1.6,
+  "urgent_eta_s": 0.8,
+  "near_exit": {
+    "hold_s": 0.45,
+    "centerline_px": 13,
+    "min_advance_px": 2.5,
+    "hue_ranges": {
+      "red": [
+        [
+          0,
+          5
+        ],
+        [
+          170,
+          179
+        ]
+      ],
+      "blue": [
+        [
+          88,
+          127
+        ]
+      ]
+    }
+  },
+  "reference_size": [
+    960,
+    600
+  ],
+  "guide_arrows": [
+    {
+      "patch": [
+        280,
+        49,
+        32,
+        28
+      ],
+      "search": [
+        280,
+        49,
+        32,
+        28
+      ]
+    },
+    {
+      "patch": [
+        280,
+        80,
+        35,
+        23
+      ],
+      "search": [
+        280,
+        80,
+        35,
+        23
+      ]
+    },
+    {
+      "patch": [
+        283,
+        106,
+        29,
+        27
+      ],
+      "search": [
+        283,
+        106,
+        29,
+        27
+      ]
+    },
+    {
+      "patch": [
+        279,
+        25,
+        33,
+        22
+      ],
+      "search": [
+        276,
+        25,
+        43,
+        172
+      ]
+    }
+  ],
+  "settings_anchor": 0,
+  "anchors": [
+    [
+      777,
+      28,
+      34,
+      32
+    ],
+    [
+      374,
+      545,
+      82,
+      33
+    ],
+    [
+      781,
+      539,
+      37,
+      38
+    ],
+    [
+      106,
+      537,
+      30,
+      41
+    ],
+    [
+      1,
+      274,
+      61,
+      47
+    ],
+    [
+      757,
+      278,
+      63,
+      46
+    ],
+    [
+      375,
+      22,
+      90,
+      59
+    ],
+    [
+      791,
+      127,
+      31,
+      57
+    ],
+    [
+      2,
+      110,
+      42,
+      65
+    ],
+    [
+      0,
+      533,
+      41,
+      44
+    ],
+    [
+      0,
+      438,
+      22,
+      53
+    ]
+  ],
+  "routes": [
+    {
+      "path": [
+        [
+          297,
+          408
+        ],
+        [
+          297,
+          458
+        ],
+        [
+          297,
+          577
+        ]
+      ],
+      "corridor_radius_px": 23,
+      "urgent_distance_px": 165
+    },
+    {
+      "path": [
+        [
+          538,
+          407
+        ],
+        [
+          538,
+          460
+        ],
+        [
+          538,
+          576
+        ]
+      ],
+      "corridor_radius_px": 23,
+      "urgent_distance_px": 165
+    },
+    {
+      "path": [
+        [
+          629,
+          205
+        ],
+        [
+          672,
+          205
+        ],
+        [
+          814,
+          205
+        ]
+      ],
+      "corridor_radius_px": 23,
+      "urgent_distance_px": 165
+    },
+    {
+      "path": [
+        [
+          626,
+          384
+        ],
+        [
+          665,
+          384
+        ],
+        [
+          816,
+          384
+        ]
+      ],
+      "corridor_radius_px": 23,
+      "urgent_distance_px": 165
+    }
+  ],
+  "reference": "ouch_16x10_clean.png",
+  "guide_reference": "ouch_16x10_guide.png"
+}

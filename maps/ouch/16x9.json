@@ -1,0 +1,190 @@
+{
+  "landmarks": {
+    "scene_anchors": [
+      0
+    ],
+    "min_map_anchors": 2,
+    "min_map_span_px": 155,
+    "search_radius_px": 8,
+    "agreement_px": 2
+  },
+  "visibility": {
+    "section_length_px": 76,
+    "max_changed_fraction": 0.43
+  },
+  "warn_eta_s": 1.6,
+  "urgent_eta_s": 0.8,
+  "near_exit": {
+    "hold_s": 0.45,
+    "centerline_px": 13,
+    "min_advance_px": 2.5,
+    "hue_ranges": {
+      "red": [
+        [
+          0,
+          5
+        ],
+        [
+          170,
+          179
+        ]
+      ],
+      "blue": [
+        [
+          88,
+          127
+        ]
+      ]
+    }
+  },
+  "reference_size": [
+    960,
+    540
+  ],
+  "guide_arrows": [],
+  "settings_anchor": 0,
+  "anchors": [
+    [
+      783,
+      5,
+      31,
+      29
+    ],
+    [
+      365,
+      505,
+      116,
+      34
+    ],
+    [
+      685,
+      505,
+      49,
+      34
+    ],
+    [
+      795,
+      504,
+      26,
+      36
+    ],
+    [
+      11,
+      503,
+      36,
+      37
+    ],
+    [
+      103,
+      509,
+      83,
+      31
+    ],
+    [
+      13,
+      244,
+      23,
+      59
+    ],
+    [
+      796,
+      243,
+      26,
+      59
+    ],
+    [
+      387,
+      3,
+      83,
+      56
+    ],
+    [
+      326,
+      244,
+      17,
+      48
+    ],
+    [
+      502,
+      248,
+      15,
+      41
+    ]
+  ],
+  "routes": [
+    {
+      "path": [
+        [
+          297,
+          378
+        ],
+        [
+          297,
+          428
+        ],
+        [
+          297,
+          539
+        ]
+      ],
+      "corridor_radius_px": 23,
+      "urgent_distance_px": 165
+    },
+    {
+      "path": [
+        [
+          538,
+          377
+        ],
+        [
+          538,
+          430
+        ],
+        [
+          538,
+          539
+        ]
+      ],
+      "corridor_radius_px": 23,
+      "urgent_distance_px": 165
+    },
+    {
+      "path": [
+        [
+          629,
+          175
+        ],
+        [
+          672,
+          175
+        ],
+        [
+          814,
+          175
+        ]
+      ],
+      "corridor_radius_px": 23,
+      "urgent_distance_px": 165
+    },
+    {
+      "path": [
+        [
+          626,
+          354
+        ],
+        [
+          665,
+          354
+        ],
+        [
+          816,
+          354
+        ]
+      ],
+      "corridor_radius_px": 23,
+      "urgent_distance_px": 165
+    }
+  ],
+  "reference": "ouch_16x9_clean.png",
+  "guide_reference": "ouch_16x9_guide.png"
+}

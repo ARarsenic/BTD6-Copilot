@@ -1,0 +1,37 @@
+{
+  "sl_map": "Monkey Meadow",
+  "aspect_profiles": ["16x10.json"],
+  "reference": "monkey_meadow_16x9_clean.png",
+  "guide_reference": "monkey_meadow_16x9_guide.png",
+  "reference_size": [960, 540],
+  "bad_approach_path": [[378, 306], [481, 306], [503, 300], [517, 285], [523, 259], [524, 205], [530, 186], [545, 177], [598, 177], [614, 185], [621, 204]],
+  "path": [[622, 275], [621, 337], [618, 352], [611, 367], [597, 375],
+           [577, 377], [406, 377], [393, 381], [382, 392], [376, 410],
+           [373, 446], [370, 487], [369, 539]],
+  "settings_anchor": 3,
+  "anchors": [[84, 154, 41, 36], [445, 154, 44, 30],
+              [698, 386, 49, 34], [783, 5, 31, 29],
+              [545, 438, 39, 39], [268, 458, 43, 38], [714, 447, 49, 36]],
+  "landmarks": {
+    "scene_anchors": [3],
+    "min_map_anchors": 2,
+    "min_map_span_px": 155,
+    "search_radius_px": 8,
+    "agreement_px": 2
+  },
+  "guide_arrows": [
+    {"patch": [176, 212, 29, 29], "search": [35, 210, 275, 32]},
+    {"patch": [359, 505, 29, 30], "search": [349, 380, 43, 160]}
+  ],
+  "corridor_radius_px": 23,
+  "visibility": {"section_length_px": 76, "max_changed_fraction": 0.43},
+  "warn_eta_s": 1.6,
+  "urgent_eta_s": 0.8,
+  "urgent_distance_px": 165,
+  "near_exit": {
+    "hold_s": 0.45,
+    "centerline_px": 13,
+    "min_advance_px": 2.5,
+    "hue_ranges": {"red": [[0, 5], [170, 179]], "blue": [[88, 127]]}
+  }
+}

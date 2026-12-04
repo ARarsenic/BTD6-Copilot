@@ -1,0 +1,179 @@
+{
+  "sl_map": "Monkey Meadow",
+  "reference": "monkey_meadow_16x10_clean.png",
+  "guide_reference": "monkey_meadow_16x10_guide.png",
+  "reference_size": [
+    960,
+    600
+  ],
+  "bad_approach_path": [[370, 337], [476, 337], [499, 331], [513, 316], [519, 289], [520, 233], [526, 214], [542, 205], [596, 205], [613, 213], [620, 232]],
+  "path": [
+    [
+      621,
+      305
+    ],
+    [
+      620,
+      369
+    ],
+    [
+      617,
+      384
+    ],
+    [
+      609,
+      400
+    ],
+    [
+      595,
+      408
+    ],
+    [
+      575,
+      410
+    ],
+    [
+      399,
+      410
+    ],
+    [
+      386,
+      414
+    ],
+    [
+      374,
+      425
+    ],
+    [
+      368,
+      444
+    ],
+    [
+      365,
+      481
+    ],
+    [
+      362,
+      523
+    ],
+    [
+      361,
+      576
+    ]
+  ],
+  "settings_anchor": 3,
+  "anchors": [
+    [
+      68,
+      181,
+      42,
+      37
+    ],
+    [
+      439,
+      181,
+      45,
+      31
+    ],
+    [
+      699,
+      419,
+      50,
+      35
+    ],
+    [
+      777,
+      28,
+      34,
+      32
+    ],
+    [
+      542,
+      473,
+      40,
+      40
+    ],
+    [
+      257,
+      493,
+      44,
+      39
+    ],
+    [
+      715,
+      482,
+      50,
+      37
+    ]
+  ],
+  "landmarks": {
+    "scene_anchors": [
+      3
+    ],
+    "min_map_anchors": 2,
+    "min_map_span_px": 155,
+    "search_radius_px": 8,
+    "agreement_px": 2
+  },
+  "guide_arrows": [
+    {
+      "patch": [
+        155,
+        240,
+        31,
+        28
+      ],
+      "search": [
+        15,
+        235,
+        285,
+        43
+      ]
+    },
+    {
+      "patch": [
+        350,
+        532,
+        31,
+        30
+      ],
+      "search": [
+        342,
+        450,
+        45,
+        128
+      ]
+    }
+  ],
+  "corridor_radius_px": 23,
+  "visibility": {
+    "section_length_px": 76,
+    "max_changed_fraction": 0.43
+  },
+  "warn_eta_s": 1.6,
+  "urgent_eta_s": 0.8,
+  "urgent_distance_px": 165,
+  "near_exit": {
+    "hold_s": 0.45,
+    "centerline_px": 13,
+    "min_advance_px": 2.5,
+    "hue_ranges": {
+      "red": [
+        [
+          0,
+          5
+        ],
+        [
+          170,
+          179
+        ]
+      ],
+      "blue": [
+        [
+          88,
+          127
+        ]
+      ]
+    }
+  }
+}
